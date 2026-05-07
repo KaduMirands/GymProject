@@ -1,0 +1,672 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>SEJA MAIS</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <!-- AOS CSS -->
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- Navbar -->
+<nav class="top-0 absolute z-50 w-full flex flex-wrap items-center justify-between px-2 py-3 navbar-expand-lg">
+  <div class="container px-4 mx-auto flex flex-wrap items-center justify-between">
+    <div class="w-full relative flex justify-between lg:w-auto lg:static lg:block lg:justify-start">
+      <a class="text-lg font-bold leading-relaxed inline-block mr-4 py-2 whitespace-nowrap uppercase text-white"
+        href="#">
+        SEJA MAIS
+      </a>
+      <button onclick="toggleNavbar('example-collapse-navbar')"
+        class="cursor-pointer text-xl leading-none px-3 py-1 block lg:hidden text-white">
+        <i class="fas fa-bars"></i>
+      </button>
+    </div>
+
+    <div id="example-collapse-navbar"
+      class="lg:flex flex-grow items-center bg-white lg:bg-transparent lg:shadow-none hidden">
+      <ul class="flex flex-col lg:flex-row list-none lg:ml-auto">
+
+        <li class="flex items-center">
+          <a class="text-orange-500 px-3 py-4">
+            <i class="fab fa-facebook"></i>
+          </a>
+        </li>
+
+        <li class="flex items-center">
+          <a class="text-orange-500 px-3 py-4">
+            <i class="fab fa-twitter"></i>
+          </a>
+        </li>
+
+        <li class="flex items-center">
+          <a class="text-orange-500 px-3 py-4">
+            <i class="fab fa-linkedin"></i>
+          </a>
+        </li>
+
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Main -->
+<main>
+
+<!-- Hero -->
+<div class="relative pt-16 pb-32 flex content-center items-center justify-center"
+  style="min-height: 95vh">
+
+  <div class="absolute top-0 w-full h-full bg-top bg-cover"
+    style="background-image: url('https://images.unsplash.com/photo-1526506118085-60ce8714f8c5');">
+    <span class="w-full h-full absolute opacity-75 bg-black"></span>
+  </div>
+
+  <div class="container relative mx-auto" data-aos="fade-in">
+    <div class="items-center flex flex-wrap">
+      <div class="w-full lg:w-6/12 px-4 ml-auto mr-auto text-center">
+        <h1 class="text-white font-semibold text-5xl">
+          SEJA <span class="text-orange-500">MAIS</span>
+        </h1>
+        <p class="mt-4 text-lg text-gray-300">
+          DESTRUA SEU LIMITE.
+        </p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- About -->
+<section class="relative py-20 bg-black text-white">
+  <div class="container mx-auto px-4">
+    <div class="items-center flex flex-wrap">
+
+      <div class="w-full md:w-4/12 px-4" data-aos="fade-right">
+        <img class="rounded-lg shadow-lg"
+          src="https://images.unsplash.com/photo-1550345332-09e3ac987658">
+      </div>
+
+      <div class="w-full md:w-5/12 px-4" data-aos="fade-left">
+        <h3 class="text-4xl font-bold">Sobre nós</h3>
+        <p>Nosso projeto consiste em oferecer mentoria e produto de mais alto nivel e consciência para nossos,
+          seja você um Iniciante, um Expert ou um Entusiasta da cultara... Estamos pronto para oferecer o melhor para
+          sua saude e estética.
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Sobre Nós -->
+<section class="py-24 bg-gradient-to-b from-gray-100 to-white overflow-hidden">
+
+  <div class="container mx-auto px-4">
+
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+
+      <!-- Texto -->
+      <div data-aos="fade-right">
+
+        <span class="text-orange-500 font-bold uppercase tracking-widest">
+          Nosso Sistema
+        </span>
+
+        <h2 class="text-5xl font-extrabold text-black mt-4 leading-tight">
+          Intregração de compras
+        </h2>
+
+        <p class="text-gray-600 text-lg mt-8 leading-relaxed">
+          Nosso projeto oferece uma dinâmicidade única, cada produto adquirido pode se atrelar
+          a outro produto, seja qual a categoria dele, oferecemos desconto de acordo com os
+          vinculos
+
+        </p>
+
+        <p class="text-gray-600 text-lg mt-6 leading-relaxed">
+          Acreditamos que saúde vai muito além da estética: envolve energia,
+          autoestima, disposição e equilíbrio para viver melhor todos os dias.. e também ser gostoso
+        </p>
+
+        <!-- estatísticas -->
+        <div class="flex flex-wrap mt-10 gap-8">
+
+          <div>
+            <h3 class="text-4xl font-bold text-orange-500">
+              +RS$50.000,00
+            </h3>
+
+            <p class="text-gray-600">
+              Em descontos ofertados
+            </p>
+          </div>
+
+          <div>
+            <h3 class="text-4xl font-bold text-orange-500">
+              8 anos
+            </h3>
+
+            <p class="text-gray-600">
+              promovendo saúde
+            </p>
+          </div>
+
+          <div>
+            <h3 class="text-4xl font-bold text-orange-500">
+              100%
+            </h3>
+
+            <p class="text-gray-600">
+              Foco na sua meta pessoal
+            </p>
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- Imagem diferenciada -->
+      <div class="relative" data-aos="fade-left">
+
+        <!-- fundo decorativo -->
+        <div class="absolute -top-6 -left-6 w-full h-full bg-orange-500 rounded-3xl opacity-20"></div>
+
+        <img
+          src="https://images.unsplash.com/photo-1518611012118-696072aa579a"
+          class="relative rounded-3xl shadow-2xl w-full object-cover">
+
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- Trainers -->
+<section class="pt-20 pb-48 bg-white">
+  <div class="container mx-auto px-4 text-center">
+
+    <h2 class="text-4xl font-bold mb-4">
+      Conheça os profissionais
+    </h2>
+
+    <p class="text-gray-600 mb-14">
+      Uma equipe preparada para ajudar você a alcançar seus objetivos com saúde.
+    </p>
+
+    
+
+    <div class="flex flex-wrap justify-center">
+
+      <!-- Profissional 1 -->
+      <div class="w-full md:w-4/12 px-4 mb-12" data-aos="flip-right">
+
+        <div class="bg-white rounded-2xl shadow-lg overflow-hidden hover:-translate-y-2 transition duration-300">
+
+          <img
+            src="https://images.unsplash.com/photo-1597347343908-2937e7dcc560"
+            class="w-full h-96 object-cover">
+
+          <div class="py-6">
+
+            <h3 class="text-2xl font-bold text-black">
+              Carlos Mendes
+            </h3>
+
+            <p class="text-orange-500 font-semibold mt-2">
+              Personal Trainer
+            </p>
+
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Profissional 2 -->
+      <div class="w-full md:w-4/12 px-4 mb-12" data-aos="flip-right" data-aos-delay="200">
+
+        <div class="bg-white rounded-2xl shadow-lg overflow-hidden hover:-translate-y-2 transition duration-300">
+
+          <img
+            src="https://images.unsplash.com/photo-1594381898411-846e7d193883"
+            class="w-full h-96 object-cover">
+
+          <div class="py-6">
+
+            <h3 class="text-2xl font-bold text-black">
+              Mariana Alves
+            </h3>
+
+            <p class="text-orange-500 font-semibold mt-2">
+              Ex usuário de Heroina
+            </p>
+
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Profissional 3 -->
+      <div class="w-full md:w-4/12 px-4 mb-12" data-aos="flip-right" data-aos-delay="400">
+
+        <div class="bg-white rounded-2xl shadow-lg overflow-hidden hover:-translate-y-2 transition duration-300">
+
+          <img
+            src="https://images.unsplash.com/photo-1567013127542-490d757e51fc"
+            class="w-full h-96 object-cover">
+
+          <div class="py-6">
+
+            <h3 class="text-2xl font-bold text-black">
+              Rafael Costa
+            </h3>
+
+            <p class="text-orange-500 font-semibold mt-2">
+              Coach de Bem-Estar
+            </p>
+
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+<!-- Produtos -->
+<section class="py-20 bg-gray-100">
+  <div class="container mx-auto px-4 text-center">
+
+    <h2 class="text-4xl font-bold mb-4 text-black">
+      Produtos à Venda
+    </h2>
+
+    <p class="text-gray-600 mb-12">
+      Confira os suplementos mais utilizados pelos atletas.
+    </p>
+
+    <div class="flex flex-wrap justify-center">
+
+      <!-- Produto 1 -->
+      <div class="w-full md:w-4/12 px-4 mb-10" data-aos="zoom-in">
+
+        <div class="bg-white rounded-lg shadow-lg overflow-hidden hover:scale-105 transition duration-300">
+
+          <img
+            src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8e"
+            class="w-full h-64 object-cover">
+
+          <div class="p-6">
+
+            <h3 class="text-2xl font-bold mb-2">
+              Whey Protein
+            </h3>
+
+            <p class="text-gray-600 mb-4">
+              Ganho de massa muscular com alta concentração proteica.
+            </p>
+
+            <span class="text-orange-500 text-3xl font-bold">
+              R$ 149,90
+            </span>
+
+            <div class="mt-6">
+              <button class="bg-orange-500 text-white px-6 py-3 rounded-full hover:bg-orange-600 transition">
+                Comprar
+              </button>
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+      <!-- Produto 2 -->
+      <div class="w-full md:w-4/12 px-4 mb-10" data-aos="zoom-in">
+
+        <div class="bg-white rounded-lg shadow-lg overflow-hidden hover:scale-105 transition duration-300">
+
+          <img
+            src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438"
+            class="w-full h-64 object-cover">
+
+          <div class="p-6">
+
+            <h3 class="text-2xl font-bold mb-2">
+              Creatina
+            </h3>
+
+            <p class="text-gray-600 mb-4">
+              Mais força, explosão e recuperação muscular.
+            </p>
+
+            <span class="text-orange-500 text-3xl font-bold">
+              R$ 89,90
+            </span>
+
+            <div class="mt-6">
+              <button class="bg-orange-500 text-white px-6 py-3 rounded-full hover:bg-orange-600 transition">
+                Comprar
+              </button>
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+      <!-- Produto 3 -->
+      <div class="w-full md:w-4/12 px-4 mb-10" data-aos="zoom-in">
+
+        <div class="bg-white rounded-lg shadow-lg overflow-hidden hover:scale-105 transition duration-300">
+
+          <img
+            src="https://images.unsplash.com/photo-1594737625785-a6cbdabd333c"
+            class="w-full h-64 object-cover">
+
+          <div class="p-6">
+
+            <h3 class="text-2xl font-bold mb-2">
+              Pré-Treino
+            </h3>
+
+            <p class="text-gray-600 mb-4">
+              Energia máxima para treinos intensos.
+            </p>
+
+            <span class="text-orange-500 text-3xl font-bold">
+              R$ 119,90
+            </span>
+
+            <div class="mt-6">
+              <button class="bg-orange-500 text-white px-6 py-3 rounded-full hover:bg-orange-600 transition">
+                Comprar
+              </button>
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>  
+<!-- Cursos -->
+<section class="py-24 bg-black text-white relative overflow-hidden">
+
+  <!-- detalhe decorativo -->
+  <div class="absolute top-0 right-0 w-72 h-72 bg-orange-500 opacity-10 rounded-full blur-3xl"></div>
+
+  <div class="container mx-auto px-4 relative z-10">
+
+    <!-- título -->
+    <div class="text-center mb-16" data-aos="fade-up">
+
+      <h2 class="text-5xl font-extrabold mb-4">
+        Cursos Premium
+      </h2>
+
+      <p class="text-gray-400 text-lg">
+        Aprenda estratégias de treino, nutrição e evolução física.
+      </p>
+
+    </div>
+
+    <!-- cards -->
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+
+      <!-- curso 1 -->
+      <div
+        class="bg-gradient-to-b from-gray-900 to-gray-800 border border-gray-700 rounded-3xl overflow-hidden shadow-2xl hover:-translate-y-3 transition duration-500"
+        data-aos="fade-up">
+
+        <img
+          src="https://images.unsplash.com/photo-1517838277536-f5f99be501cd"
+          class="w-full h-60 object-cover">
+
+        <div class="p-8">
+
+          <span class="bg-orange-500 text-white text-sm px-4 py-1 rounded-full">
+            MAIS VENDIDO
+          </span>
+
+          <h3 class="text-3xl font-bold mt-5 mb-4">
+            Hipertrofia Extrema
+          </h3>
+
+          <p class="text-gray-400 mb-6">
+            Método completo para crescimento muscular acelerado.
+          </p>
+
+          <!-- benefícios -->
+          <ul class="space-y-3 mb-8 text-gray-300">
+
+            <li>
+              <i class="fas fa-check text-orange-500 mr-2"></i>
+              Planilhas de treino
+            </li>
+
+            <li>
+              <i class="fas fa-check text-orange-500 mr-2"></i>
+              Dieta completa
+            </li>
+
+            <li>
+              <i class="fas fa-check text-orange-500 mr-2"></i>
+              Suporte exclusivo
+            </li>
+
+          </ul>
+
+          <div class="flex items-center justify-between">
+
+            <span class="text-4xl font-bold text-orange-500">
+              R$ 297
+            </span>
+
+            <button
+              class="bg-orange-500 hover:bg-orange-600 px-6 py-3 rounded-full font-semibold transition">
+              Inscrever-se
+            </button>
+
+          </div>
+
+        </div>
+      </div>
+
+      <!-- curso 2 -->
+      <div
+        class="bg-gradient-to-b from-gray-900 to-gray-800 border border-gray-700 rounded-3xl overflow-hidden shadow-2xl hover:-translate-y-3 transition duration-500"
+        data-aos="fade-up"
+        data-aos-delay="200">
+
+        <img
+          src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48"
+          class="w-full h-60 object-cover">
+
+        <div class="p-8">
+
+          <span class="bg-white text-black text-sm px-4 py-1 rounded-full">
+            NOVO
+          </span>
+
+          <h3 class="text-3xl font-bold mt-5 mb-4">
+            Nutrição Anabólica
+          </h3>
+
+          <p class="text-gray-400 mb-6">
+            Aprenda como estruturar dietas para máximo rendimento.
+          </p>
+
+          <ul class="space-y-3 mb-8 text-gray-300">
+
+            <li>
+              <i class="fas fa-check text-orange-500 mr-2"></i>
+              Cardápios completos
+            </li>
+
+            <li>
+              <i class="fas fa-check text-orange-500 mr-2"></i>
+              Estratégias de bulking
+            </li>
+
+            <li>
+              <i class="fas fa-check text-orange-500 mr-2"></i>
+              Ajustes hormonais
+            </li>
+
+          </ul>
+
+          <div class="flex items-center justify-between">
+
+            <span class="text-4xl font-bold text-orange-500">
+              R$ 197
+            </span>
+
+            <button
+              class="bg-orange-500 hover:bg-orange-600 px-6 py-3 rounded-full font-semibold transition">
+              Inscrever-se
+            </button>
+
+          </div>
+
+        </div>
+      </div>
+
+      <!-- curso 3 -->
+      <div
+        class="bg-gradient-to-b from-orange-500 to-orange-700 rounded-3xl overflow-hidden shadow-2xl hover:-translate-y-3 transition duration-500"
+        data-aos="fade-up"
+        data-aos-delay="400">
+
+        <img
+          src="https://images.unsplash.com/photo-1518611012118-696072aa579a"
+          class="w-full h-60 object-cover">
+
+        <div class="p-8 text-white">
+
+          <span class="bg-black text-white text-sm px-4 py-1 rounded-full">
+            VIP
+          </span>
+
+          <h3 class="text-3xl font-bold mt-5 mb-4">
+            Consultoria PRO
+          </h3>
+
+          <p class="text-orange-100 mb-6">
+            Acompanhamento completo individual para evolução máxima.
+          </p>
+
+          <ul class="space-y-3 mb-8">
+
+            <li>
+              <i class="fas fa-star mr-2"></i>
+              Atendimento personalizado
+            </li>
+
+            <li>
+              <i class="fas fa-star mr-2"></i>
+              Ajuste semanal
+            </li>
+
+            <li>
+              <i class="fas fa-star mr-2"></i>
+              Acesso vitalício
+            </li>
+
+          </ul>
+
+          <div class="flex items-center justify-between">
+
+            <span class="text-4xl font-bold">
+              R$ 497
+            </span>
+
+            <button
+              class="bg-black hover:bg-gray-900 px-6 py-3 rounded-full font-semibold transition">
+              Entrar
+            </button>
+
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Contact -->
+<section class="pb-20 bg-black text-white text-center">
+  <h2 class="text-4xl">Entre em contato</h2>
+</section>
+
+<!-- Footer ORIGINAL COMPLETO -->
+<footer class="relative bg-gray-300 pt-8 pb-6">
+
+  <div class="container mx-auto px-4">
+    <div class="flex flex-wrap">
+
+      <div class="w-full lg:w-6/12 px-4">
+        <h4 class="text-3xl font-semibold">Siga nossas redes sociais</h4>
+
+        <h5 class="text-lg mt-0 mb-2 text-gray-700">
+          Nossas redes respondemos em até 3 meses úteis.
+        </h5>
+
+        <div class="mt-6">
+
+          <button class="bg-white shadow-lg h-10 w-10 rounded-full mr-2 p-3">
+            <i class="fab fa-twitter text-orange-500"></i>
+          </button>
+
+          <button class="bg-white shadow-lg h-10 w-10 rounded-full mr-2 p-3">
+            <i class="fab fa-facebook-square text-orange-500"></i>
+          </button>
+
+          <button class="bg-white shadow-lg h-10 w-10 rounded-full mr-2 p-3">
+            <i class="fab fa-linkedin text-orange-500"></i>
+          </button>
+
+        </div>
+      </div>
+
+    </div>
+
+    <hr class="my-6 border-gray-400" />
+
+    <div class="text-center text-gray-600">
+      Copyright © Grupo de Quinta
+    </div>
+  </div>
+
+</footer>
+
+<!-- Scripts -->
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+<script>
+function toggleNavbar(collapseID) {
+  document.getElementById(collapseID).classList.toggle('hidden');
+  document.getElementById(collapseID).classList.toggle('block');
+}
+
+document.addEventListener("DOMContentLoaded", function () {
+  AOS.init({
+    delay: 200,
+    duration: 1200,
+    once: false,
+  });
+});
+</script>
+
+</body>
+</html>
+
